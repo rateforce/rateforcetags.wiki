@@ -1,0 +1,168 @@
+Welcome to the rateforcetags wiki!
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/ADMIN/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/ADMIN/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link=blue vlink=purple>
+
+
+Tag | Type | Description | Example
+-- | -- | -- | --
+  |   |   |  
+SPName | Static value | Service provider name | <SPName>asp.com</SPName>
+CustLoginId | Static value | Customer Login ID | <CustLoginId>20143142</CustLoginId>
+EncryptionTypeCd | Static value | Encrypted  type password,Pass None | <EncryptionTypeCd>None</EncryptionTypeCd>
+ClientDt | Date | Client requested date and time,We pass current EST date and yyyy/mm/dd   format | <ClientDt>2024-09-19</ClientDt>
+CustLangPref | Static value | Preferred language for the customer | <CustLangPref>eN-US</CustLangPref>
+Org | Static value | Organization name | <Org>Aspire General Insurance</Org>
+Name | Static value | Application name | <Name>Aspire Agency Portal Rate</Name>
+Version | Static value | Application version | <Version>7.0</Version>
+com.asp_Method |   | Custom method for the client application | <com.asp_Method>RC1</com.asp_Method>
+RqUID | Static value | We pass request Id in this node. This will be unique on each RC request,   and this will be the same Across the RC2 and RC3 request if customer go with   this rate call request plan. This must be unique, and RF will provide unique   request ID on each rate call 1 request so, this will be use communicate   across the RC2 and RC3 request. | <RqUID>180f5edb-ff48-4343-b056-c527295204f7</RqUID>
+com.asp_VendorQuoteNumber | Static value | Pass Rateforce quoteID  for reference | <com.asp_VendorQuoteNumber>325625</com.asp_VendorQuoteNumber>
+PersAutoPolicyQuoteInqRq/RqUID | Static value | Same as above- RqUID | <RqUID>180f5edb-ff48-4343-b056-c527295204f7</RqUID>
+TransactionRequestDt | Date | Pass request date and time to rater for transaction | <TransactionRequestDt>09/19/2024 08:56:46   AM</TransactionRequestDt>
+TransactionEffectiveDt | Date | Pass effective date and time for requested policy. Effective date must be   current date or future date, not allow past date | <TransactionEffectiveDt>2024-09-19</TransactionEffectiveDt>
+CurCd | Text | Pass the currency code. Here we pass "USD" static value | <CurCd>USD</CurCd>
+AddrTypeCd | Text | Pass address type (e.g - StreetAddress,MailingAddress) | <AddrTypeCd>StreetAddress</AddrTypeCd>
+Addr1 | Text | Pass street address | <Addr1>508 E Bellevue RD</Addr1>
+Addr2 | Text | Pass Apt/Suite name |  
+City | Text | City name | <City>Atwater</City>
+StateProvCd | Text | State code | <StateProvCd>CA</StateProvCd>
+PostalCode | number | Postal code | <PostalCode>95301</PostalCode>
+AgencyId | int | Agency ID | <AgencyId>20143142</AgencyId>
+ContractNumber | number | Producer contract number | <ContractNumber>888</ContractNumber>
+GeneralPartyInfo/AddrTypeCd | Text | Pass address type  (e.g -   StreetAddress,MailingAddress) | <AddrTypeCd>StreetAddress</AddrTypeCd>
+GeneralPartyInfo/Addr1 | Text | Pass street address | <Addr1>6581 Putney Rd s</Addr1>
+GeneralPartyInfo/City | Text | City name | <City>Arcadia</City>
+GeneralPartyInfo/StateProvCd | Text | State code | <StateProvCd>MI</StateProvCd>
+GeneralPartyInfo/PostalCode | number | Postal code | <PostalCode>49613</PostalCode>
+GeneralPartyInfo/County | Text | Country name | <County>Arcadia CDP</County>
+GeneralPartyInfo/AddrTypeCd | Text | Pass address type (e.g - StreetAddress,MailingAddress) | <AddrTypeCd>MailingAddress</AddrTypeCd>
+GeneralPartyInfo/Addr1 | Text | Pass mailing address | <Addr1>6581 Putney Rd </Addr1>
+GeneralPartyInfo/City | Text | City name | <City>Arcadia</City>
+GeneralPartyInfo/StateProvCd | Text | State code | <StateProvCd>MI</StateProvCd>
+GeneralPartyInfo/PostalCode | number | Postal code | <PostalCode>49613</PostalCode>
+Surname | Text | Insure surname | <Surname>Test</Surname>
+GivenName | Text | Insure name | <GivenName>Test</GivenName>
+PhoneTypeCd | number | Type of phone - Pass "Cell" or "Home" | <PhoneTypeCd>Cell</PhoneTypeCd> /  <PhoneTypeCd>Home</PhoneTypeCd>
+CommunicationUseCd | Text | Phone type for use for communication - Pass "Cell" and   "Home" | <CommunicationUseCd>Cell</CommunicationUseCd> /   <PhoneTypeCd>Home</PhoneTypeCd>
+PhoneNumber | number | Phone number | <PhoneNumber>7689607869</PhoneNumber>
+EmailAddr |   | Email address | <EmailAddr>test19@test.com</EmailAddr>
+InsuredOrPrincipalRoleCd | Text | Specifies role is insured or other role | <InsuredOrPrincipalRoleCd>Insured</InsuredOrPrincipalRoleCd>
+GenderCd |   | Gender -  A single-character   representation the gender.Pass M   or F (M for Male , F   for Female) | <GenderCd>M</GenderCd>
+BirthDt | Date | Date of birth - Pass in yyyy/mm/dd format | <BirthDt>1976-02-07</BirthDt>
+LOBCd | Text | Pass Line of business code, Here we pass "AUTOP" (Auto Policy) | <LOBCd>AUTOP</LOBCd>
+LOBSubCd | Text | Pass Line of business Sub-code,Here we pass "NSTD"   (Non-standard). | <LOBSubCd>NSTD</LOBSubCd>
+EffectiveDt | Date | Start date of the contract. It must be current date or future date,not   allow past date.Format- yyyy/mm/dd | <EffectiveDt>2024-09-19</EffectiveDt>
+ExpirationDt | Date | End date of the contract.Format - yyyy/mm/dd | <ExpirationDt>2025-03-19</ExpirationDt>
+StartTime | Date | Exact start date and time of the contract | <StartTime>09/19/2024 08:55:24 AM</StartTime>
+EndTime | Date | Exact end date and time of the contract | <EndTime>03/19/2025 08:55:24 AM</EndTime>
+NumUnits | int | Number of unit for the contract term | <NumUnits>6</NumUnits>
+UnitMeasurementCd | Text | Unit of measurement for duration. Here pass MON means Month | <UnitMeasurementCd>MON</UnitMeasurementCd>
+OtherInsuranceWithCompanyCd |   | Specifies whether the insured have a other insurance policies with the   same company.Here Pass Yes or No | <OtherInsuranceWithCompanyCd>No</OtherInsuranceWithCompanyCd>
+LengthTimeCurrentAddr/DurationPeriod/NumUnits | number | Number of units for the duration | <NumUnits>0</NumUnits>
+LengthTimeCurrentAddr/DurationPeriod/UnitMeasurementCd | Text | Unit measurement for duration  -   MON means Month | <UnitMeasurementCd>MON</UnitMeasurementCd>
+PersAutoLineBusiness/LOBCd | Text | Pass Line of business code, Here we pass "AUTOP" (Auto Policy) | <LOBCd>AUTOP</LOBCd>
+PersAutoLineBusiness/LOBSubCd | Text | Pass Line of business Sub-code,Here we pass "NSTD"   (Non-standard). | <LOBSubCd>NSTD</LOBSubCd>
+DriverInfo/PersonInfo/GenderCd |   | Driver gender -  A single-character   representation of the gender of the driver. Pass M or F (M   for Male , F for Female) | <GenderCd>M</GenderCd>
+DriverInfo/PersonInfo/BirthDt | Date | Driver date of birth. Format - yyyy/mm/dd | <BirthDt>1976-02-07</BirthDt>
+DriverInfo/NumUnits | int | Number of unit | <NumUnits>0</NumUnits>
+DriverInfo/UnitMeasurementCd | Text | Unit of measurement  - MON means Month | <UnitMeasurementCd>MON</UnitMeasurementCd>
+MaritalStatusCd |   | Marital status of driver. A single-character representation of the   marital status of the driver. S   - Single,M - Married,SE - Separated | <MaritalStatusCd>S</MaritalStatusCd>
+DriversLicenseNumber |   | Driver's license number | <DriversLicenseNumber>m123456654321</DriversLicenseNumber>
+LicensedDt | Date | Driver's license date.Format - yyyy/mm/dd | <LicensedDt>1992-02-07</LicensedDt>
+LicenseClassCd | Text | Driver's license status. (e.g - Active) | <LicenseClassCd>Active</LicenseClassCd>
+DriversLicense/StateProvCd |   | State code where the license was   issued. (e.g MI for Michigan) | <StateProvCd>MI</StateProvCd>
+LicenseTypeCd | Text | Type of license | <LicenseTypeCd>Driver</LicenseTypeCd>
+LicenseStatusCd | Text | Currunt status of license. (e.g - Active) | <LicenseStatusCd>Active</LicenseStatusCd>
+License / StateProvCd |   | State code where the license was   issued. MI for Michigan | <StateProvCd>MI</StateProvCd>
+License/LicensedDt | date | First issued license date.Format -   yyyy/mm/dd | <LicensedDt>1992-02-07</LicensedDt>
+License/LicenseClassCd | Text | Class or category of the license.   (e.g - Active) | <LicenseClassCd>Active</LicenseClassCd>
+DriverRelationshipToApplicantCd |   | Define relationship between driver and applicant.(e.g - IN for Insure) | <DriverRelationshipToApplicantCd>IN</DriverRelationshipToApplicantCd>
+GoodStudentCd |   | Driver is good student or not. A   single-character representation the driver is good student or not. N for NO,Y   for YES | <GoodStudentCd>N</GoodStudentCd>
+RatedTotalMonthsLicensed | int | Total months of license.Pass number of month | <RatedTotalMonthsLicensed>0</RatedTotalMonthsLicensed>
+DistantStudentInd |   |   | <DistantStudentInd>0</DistantStudentInd>
+com.asp_TotalPoints | int | Total violation points.Pass number | <com.asp_TotalPoints>0</com.asp_TotalPoints>
+com.asp_WorkLossWaiver |   | Driver is WorkLossWaiver or not. Pass 0 or 1 (0 define false,1 define   true) | <com.asp_WorkLossWaiver>0</com.asp_WorkLossWaiver>
+com.asp_PIPExclusion |   | Define driver have a Proof of Prior Insurance or not. Pass 0   or 1 (0 define false,1 define true) | <com.asp_PIPExclusion>0</com.asp_PIPExclusion>
+Manufacturer |   | Vehicle's manufacturer name | <Manufacturer>INFINITI</Manufacturer>
+Model |   | Vehicle's model name | <Model>I30 BASE/I30T</Model>
+ModelYear |   | Vehicle's model year | <ModelYear>1998</ModelYear>
+Amt | int | Cost of the vehicle when new (e.g -0) | <Amt>0</Amt>
+EstimatedAnnualDistance / NumUnits | int | Vehicle's annual distance number of unit. Pass number(e.g -3999) | <NumUnits>3999</NumUnits>
+EstimatedAnnualDistance   /UnitMeasurementCd | Text | Vehicle's unit of measurement code (e.g -Miles) | <UnitMeasurementCd>Miles</UnitMeasurementCd>
+LeasedVehInd |   | Indicates if the vehicle is leased.Pass 0 or 1 (0 for No,1 for yes) | <LeasedVehInd>0</LeasedVehInd>
+NumCylinders | int | Number of engine cylinders.Pass number | <NumCylinders>4</NumCylinders>
+VehIdentificationNumber |   | Vehicle's unique identification number (VIN) | <VehIdentificationNumber>JNKCA21A1WT631696</VehIdentificationNumber>
+DaytimeRunningLightInd |   |   | <DaytimeRunningLightInd>0</DaytimeRunningLightInd>
+GaragingCd |   | Indicates where the vehicle is garaged.(e.g - N for No) | <GaragingCd>N</GaragingCd>
+DistanceOneWay/NumUnits |   | One way distance driver number of unit. Pass number | <NumUnits>11</NumUnits>
+DistanceOneWay/UnitMeasurementCd |   | One way distance code. (e.g - SMI) | <UnitMeasurementCd>SMI</UnitMeasurementCd>
+OdometerReading / NumUnits | int | Current odometer reading number of unit.Pass number | <NumUnits>0</NumUnits>
+OdometerReading / UnitMeasurementCd |   | Current odometer reading measurement code (e.g -Miles) | <UnitMeasurementCd>Miles</UnitMeasurementCd>
+SalvagedInd |   | Indicates if the vehicle is salvaged. N for No | <SalvagedInd>N</SalvagedInd>
+CoverageCd | Text | Define Bodily injury coverage Code | <CoverageCd>BI</CoverageCd>
+CoverageDesc | Text | BI coverage description name | <CoverageDesc>Liability BI</CoverageDesc>
+FormatInteger | int | BI coverage value for PerPerson,   It only Accept $50,000 and $250,000 in per person limit | <FormatInteger>50000</FormatInteger>
+LimitAppliesToCd | Text | Define limit applies on Per person Code | <LimitAppliesToCd>PerPerson</LimitAppliesToCd>
+FormatInteger | int | BI coverage value for Per   Accident, It only Accept $100,000 and $500,000 in Per Accident limit | <FormatInteger>100000</FormatInteger>
+LimitAppliesToCd | Text | Define limit applies on Per Accident Code | <LimitAppliesToCd>PerAcc</LimitAppliesToCd>
+com.asp_VehSymbol |   | We're passing static value each time since it was requirement from aspire | <com.asp_VehSymbol>21</com.asp_VehSymbol>
+Coverage/CoverageCd | Text | Define Property Damage Coverage   Code | <CoverageCd>PD</CoverageCd>
+Coverage/CoverageDesc | Text | PD coverage description name | <CoverageDesc>Liability PD</CoverageDesc>
+Coverage/FormatInteger | int | PD coverage  value, it only accepts $10,000, $50,000   and $100,000 | <FormatInteger>10000</FormatInteger>
+Coverage/LimitAppliesToCd | Text | Define Limit applies on Per accident Code | <LimitAppliesToCd>PerAcc</LimitAppliesToCd>
+Coverage/CoverageCd | Text | Define Personal Injury Protection coverage code | <CoverageCd>PIP</CoverageCd>
+Coverage/CoverageDesc | Text | PIP Exp(Extended expense protection) coverage description name | <CoverageDesc>PIP_ExE</CoverageDesc>
+Limit/FormatInteger | int | it only accepts limit 0 to $500,000 and upto unlimited also. | <FormatInteger>250000</FormatInteger>
+Deductible/FormatInteger | int | it only accepts limit $300,$1000,$5000 and $10000 | <FormatInteger>300</FormatInteger>
+Coverage/CoverageCd | Text | Define Primary Personal Injury Protection coverage code | <CoverageCd>PIP</CoverageCd>
+Coverage/CoverageDesc | Text | Define Primary protection for PIP coverage description name | <CoverageDesc>PIP_Primary</CoverageDesc>
+Coverage/CoverageCd | Text | Define Personal Property Insurance coverage | <CoverageCd>PPI</CoverageCd>
+Coverage/CoverageDesc | Text | Define Coverage for personal property insurance coverage description name | <CoverageDesc>PPI</CoverageDesc>
+Coverage/FormatInteger | int | PPI coverage limit is   Maximum  $1,000,000. | <FormatInteger>1000000</FormatInteger>
+com.asp_IsTurbo |   | Indicates if the vehicle have a turbocharger.Pass 0 or 1 (0 for No,1 for   yes) | <com.asp_IsTurbo>0</com.asp_IsTurbo>
+VehUseCd |   | It  accepts PL,Co and BU code for vehicle use (PL-   Pleasure ,Co - Commute ,Bu - Business) | <VehUseCd>PL</VehUseCd>
+com.asp_vinOverride |   | Define VIN is override or not. if   0 then not override,1 then override | <com.asp_vinOverride>0</com.asp_vinOverride>
+Location/AddrTypeCd | text | Pass address type (e.g - StreetAddress,MailingAddress) | <AddrTypeCd>StreetAddress</AddrTypeCd>
+Location/Addr1 | text | Pass street address | <Addr1>6581 Putney Rd </Addr1>
+Location/City | text | City name | <City>Arcadia</City>
+Location/StateProvCd | text | State code | <StateProvCd>MI</StateProvCd>
+Location/PostalCode | number | Postal code | <PostalCode>49613</PostalCode>
+com.asp_OutsideCityLimits |   | The location is not outside city limits, current value is N Means No,   this can be Y if location is out side of city limits | <com.asp_OutsideCityLimits>N</com.asp_OutsideCityLimits>
+com.asp_AreaIdentifier |   | The area is identified as Inkster city, this can be different from city   name, Like any lake side area, or any place on which area known by. | <com.asp_AreaIdentifier>Arcadia CDP</com.asp_AreaIdentifier>
+com.asp_OverrideAddress |   | No override has been made to the address, If address is not verified by   auto verified system then agent can override it by making override check box   YES, then this value will be 1. Pass 0 or 1 | <com.asp_OverrideAddress>0</com.asp_OverrideAddress>
+Location/AddrTypeCd | Text | Pass address type (e.g - StreetAddress,MailingAddress) | <AddrTypeCd>MailingAddress</AddrTypeCd>
+Location/Addr1 | Text | Pass street address | <Addr1>6581 Putney Rd </Addr1>
+Location/City | Text | City name | <City>Arcadia</City>
+Location/StateProvCd | Text | State code | <StateProvCd>MI</StateProvCd>
+Location/PostalCode | number | Postal code | <PostalCode>49613</PostalCode>
+com.asp_OutsideCityLimits |   | The location is not outside city limits, current value is N Means No,   this can be Y if location is out side of city limits | <com.asp_OutsideCityLimits>N</com.asp_OutsideCityLimits>
+com.asp_AreaIdentifier |   | The area is identified as Inkster city, this can be different from city   name, Like any lake side area, or any place on which area known by. | <com.asp_AreaIdentifier>Arcadia CDP</com.asp_AreaIdentifier>
+com.asp_OverrideAddress |   | No override has been made to the address, If address is not verified by   auto verified system then agent can override it by making override check box   YES, then this value will be 1. Pass 0 or 1 | <com.asp_OverrideAddress>0</com.asp_OverrideAddress>
+com.asp_PersonalInjuryProtection | Text | Define personal injury protection | <com.asp_PersonalInjuryProtection>PIP   Prim</com.asp_PersonalInjuryProtection>
+com.asp_MiniTort |   | Indicates mini-tort coverage.Pass 0 or 1 (1 – Mini-tort coverage is   selected,0 - not selected) | <com.asp_MiniTort>1</com.asp_MiniTort>
+com.asp_UMBI |   | Indicates uninsured motorist bodily injury coverage, Pass 0 or 1 (1 –   Uninsured motorist bodily injury coverage is selected,0 - not selected). | <com.asp_UMBI>1</com.asp_UMBI>
+FeeName | Text | The name of the installment fee. | <FeeName>Installment Fee</FeeName>
+FeeValue |   | Pass fee value. The fee applies to a six-payment plan. | <FeeValue>DM 6 Pay</FeeValue>
+com.asp_DocumentDelivery | Text | Specifies the method of   document delivery, Documents are delivered electronically, Value will be   different if document sent differently like physically mail. | <com.asp_DocumentDelivery>eDoc</com.asp_DocumentDelivery>
+
+
+
+</body>
+
+</html>
