@@ -1,7 +1,8 @@
-Welcome to the rateforcetags wiki!
+Welcome to the rateforce tags wiki!
 
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -16,12 +17,11 @@ href="file:///C:/Users/ADMIN/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 
 </head>
 
-<body link=blue vlink=purple>
+<body link="#0563C1" vlink="#954F72">
 
 
 Tag | Type | Description | Example
 -- | -- | -- | --
-  |   |   |  
 SPName | Static value | Service provider name | <SPName>asp.com</SPName>
 CustLoginId | Static value | Customer Login ID | <CustLoginId>20143142</CustLoginId>
 EncryptionTypeCd | Static value | Encrypted  type password,Pass None | <EncryptionTypeCd>None</EncryptionTypeCd>
@@ -97,7 +97,7 @@ GoodStudentCd |   | Driver is good student or not. A   single-character represe
 RatedTotalMonthsLicensed | int | Total months of license.Pass number of month | <RatedTotalMonthsLicensed>0</RatedTotalMonthsLicensed>
 DistantStudentInd |   |   | <DistantStudentInd>0</DistantStudentInd>
 com.asp_TotalPoints | int | Total violation points.Pass number | <com.asp_TotalPoints>0</com.asp_TotalPoints>
-com.asp_WorkLossWaiver |   | Driver is WorkLossWaiver or not. Pass 0 or 1 (0 define false,1 define   true) | <com.asp_WorkLossWaiver>0</com.asp_WorkLossWaiver>
+com.asp_WorkLossWaiver |   | Driver is Work Loss Waiver or not. Pass 0 or 1 (0 define   false,1 define true) | <com.asp_WorkLossWaiver>0</com.asp_WorkLossWaiver>
 com.asp_PIPExclusion |   | Define driver have a Proof of Prior Insurance or not. Pass 0   or 1 (0 define false,1 define true) | <com.asp_PIPExclusion>0</com.asp_PIPExclusion>
 Manufacturer |   | Vehicle's manufacturer name | <Manufacturer>INFINITI</Manufacturer>
 Model |   | Vehicle's model name | <Model>I30 BASE/I30T</Model>
@@ -122,22 +122,38 @@ LimitAppliesToCd | Text | Define limit applies on Per person Code | <LimitApplie
 FormatInteger | int | BI coverage value for Per   Accident, It only Accept $100,000 and $500,000 in Per Accident limit | <FormatInteger>100000</FormatInteger>
 LimitAppliesToCd | Text | Define limit applies on Per Accident Code | <LimitAppliesToCd>PerAcc</LimitAppliesToCd>
 com.asp_VehSymbol |   | We're passing static value each time since it was requirement from aspire | <com.asp_VehSymbol>21</com.asp_VehSymbol>
-Coverage/CoverageCd | Text | Define Property Damage Coverage   Code | <CoverageCd>PD</CoverageCd>
+Coverage/CoverageCd | Text | Define Property Damage Coverage Code | <CoverageCd>PD</CoverageCd>
 Coverage/CoverageDesc | Text | PD coverage description name | <CoverageDesc>Liability PD</CoverageDesc>
-Coverage/FormatInteger | int | PD coverage  value, it only accepts $10,000, $50,000   and $100,000 | <FormatInteger>10000</FormatInteger>
+Coverage/FormatInteger | int | PD coverage  value, it   only accepts $10,000, $50,000 and $100,000 | <FormatInteger>10000</FormatInteger>
 Coverage/LimitAppliesToCd | Text | Define Limit applies on Per accident Code | <LimitAppliesToCd>PerAcc</LimitAppliesToCd>
 Coverage/CoverageCd | Text | Define Personal Injury Protection coverage code | <CoverageCd>PIP</CoverageCd>
 Coverage/CoverageDesc | Text | PIP Exp(Extended expense protection) coverage description name | <CoverageDesc>PIP_ExE</CoverageDesc>
-Limit/FormatInteger | int | it only accepts limit 0 to $500,000 and upto unlimited also. | <FormatInteger>250000</FormatInteger>
+Coverage/Option/OptionCd | Text | In the case of unlimited or PIP Excluded,when it's unlimited PIP it   contains Option code to identify it's unlimied PIP Limit. In this of excluded   driver Pass "Exclusion" as Option Code | <OptionCd>Unlimited</OptionCd>
+Coverage/Option/OptionValue | int | In the case of unlimited, it contains Option Value 1 as Unlimited PIP, or   In case of option 4 PIP excluded pass count of total driver which needs to be   excluded from PIP | <OptionValue>1</OptionValue>
+Limit/FormatInteger | int | It shows PIP selected limits it accepts, 0 for Unlimtied Option and No   PIP, $500000,$250000,$50000 | <FormatInteger>250000</FormatInteger>
 Deductible/FormatInteger | int | it only accepts limit $300,$1000,$5000 and $10000 | <FormatInteger>300</FormatInteger>
-Coverage/CoverageCd | Text | Define Primary Personal Injury Protection coverage code | <CoverageCd>PIP</CoverageCd>
-Coverage/CoverageDesc | Text | Define Primary protection for PIP coverage description name | <CoverageDesc>PIP_Primary</CoverageDesc>
+Coverage/CoverageCd | Text | Define Primary Personal Injury Protection coverage type code | <CoverageCd>PIP</CoverageCd>
+Coverage/CoverageDesc | Text | Define Primary protection for PIP coverage Type description name | <CoverageDesc>PIP_Primary</CoverageDesc>
+Coverage/CoverageCd | Text | Define Attendant Care Rider | <CoverageCd>AC</CoverageCd>
+Coverage/CoverageDesc | Text | We're passing same coverage description as we're passing on   PIP | <CoverageDesc>PIP_ExE</CoverageDesc>
+Coverage/FormatInteger | int | AC coverage  value,   We're passing same PIP value on AC coverage value | <FormatInteger>250000</FormatInteger>
 Coverage/CoverageCd | Text | Define Personal Property Insurance coverage | <CoverageCd>PPI</CoverageCd>
 Coverage/CoverageDesc | Text | Define Coverage for personal property insurance coverage description name | <CoverageDesc>PPI</CoverageDesc>
 Coverage/FormatInteger | int | PPI coverage limit is   Maximum  $1,000,000. | <FormatInteger>1000000</FormatInteger>
+Coverage/CoverageCd | Text | Define Uninsured Motorist Liability coverage Code | <CoverageCd>UMBI</CoverageCd>
+Coverage/CoverageDesc | Text | Uninsured Motorist Liability coverage description name | <CoverageDesc>Uninsured Motorist Liability   Coverage</CoverageDesc>
+Coverage/FormatInteger | int | UMBI coverage value for PerPerson, It only Accept $50,000, $100,000,   $250,000 an $20,000 in per person limit | <FormatInteger>50000</FormatInteger>
+Coverage/LimitAppliesToCd | Text | Define limit applies on Per person Code | <LimitAppliesToCd>PerPerson</LimitAppliesToCd>
+Coverage/FormatInteger | int | UMBI coverage value for Per Accident, It only Accept $100,000, $300,000 , $500,000 and $40,000 in Per Accident limit | <FormatInteger>100000</FormatInteger>
+com.asp_VehSymbol |   | We're passing static value each time since it was requirement from aspire | <com.asp_VehSymbol>21</com.asp_VehSymbol>
+LimitAppliesToCd | Text | Define limit applies on Per Accident Code | <LimitAppliesToCd>PerAcc</LimitAppliesToCd>
+Coverage/CoverageCd | Text | Define Limited Property Damage Liability | <CoverageCd>LPD</CoverageCd>
+Coverage/CoverageDesc | Text | LPD coverage description name | <CoverageDesc>Liability PD</CoverageDesc>
+Coverage/FormatInteger | int | LPD coverage  value, it   only accepts 0 and $3000 | <FormatInteger>3000</FormatInteger>
+Coverage/LimitAppliesToCd | Text | Define Limit applies PD Each Occ | <LimitAppliesToCd>PDEachOcc</LimitAppliesToCd>
 com.asp_IsTurbo |   | Indicates if the vehicle have a turbocharger.Pass 0 or 1 (0 for No,1 for   yes) | <com.asp_IsTurbo>0</com.asp_IsTurbo>
 VehUseCd |   | It  accepts PL,Co and BU code for vehicle use (PL-   Pleasure ,Co - Commute ,Bu - Business) | <VehUseCd>PL</VehUseCd>
-com.asp_vinOverride |   | Define VIN is override or not. if   0 then not override,1 then override | <com.asp_vinOverride>0</com.asp_vinOverride>
+com.asp_vinOverride |   | Define VIN is override or not. if 0 then not override,1 then   override | <com.asp_vinOverride>0</com.asp_vinOverride>
 Location/AddrTypeCd | text | Pass address type (e.g - StreetAddress,MailingAddress) | <AddrTypeCd>StreetAddress</AddrTypeCd>
 Location/Addr1 | text | Pass street address | <Addr1>6581 Putney Rd </Addr1>
 Location/City | text | City name | <City>Arcadia</City>
