@@ -1,0 +1,271 @@
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="ACORD">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="InsuranceSvcRq">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PersAutoPolicyQuoteInqRq">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element type="xs:string" name="com.asp_DocumentDelivery"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="InsuranceSvcRs">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element type="xs:string" name="RqUID"/>
+              <xs:element name="PersAutoPolicyQuoteInqRs">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element type="xs:string" name="RqUID"/>
+                    <xs:element name="PersPolicy">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="PaymentOption" maxOccurs="unbounded" minOccurs="0">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element type="xs:byte" name="PaymentPlanCd"/>
+                                <xs:element type="xs:string" name="MethodPaymentCd"/>
+                                <xs:element type="xs:string" name="Description"/>
+                                <xs:element type="xs:float" name="DownPaymentPct"/>
+                                <xs:element type="xs:byte" name="NumPayments"/>
+                                <xs:element type="xs:byte" name="Term"/>
+                                <xs:element name="InstallmentInfo" maxOccurs="unbounded" minOccurs="0">
+                                  <xs:complexType>
+                                    <xs:choice maxOccurs="unbounded" minOccurs="0">
+                                      <xs:element name="InstallmentAmt">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element type="xs:float" name="Amt"/>
+                                          </xs:sequence>
+                                        </xs:complexType>
+                                      </xs:element>
+                                      <xs:element type="xs:byte" name="InstallmentNumber"/>
+                                      <xs:element name="Fee">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element name="FeeAmt">
+                                              <xs:complexType>
+                                                <xs:sequence>
+                                                  <xs:element type="xs:float" name="Amt"/>
+                                                  <xs:element type="xs:string" name="CurCd"/>
+                                                </xs:sequence>
+                                              </xs:complexType>
+                                            </xs:element>
+                                          </xs:sequence>
+                                          <xs:attribute type="xs:string" name="FeeType" use="optional"/>
+                                        </xs:complexType>
+                                      </xs:element>
+                                      <xs:element type="xs:date" name="com.asp_DueDate"/>
+                                    </xs:choice>
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element type="xs:float" name="TotalPremium"/>
+                                <xs:element type="xs:short" name="com.asp_Bi_50_Premium"/>
+                                <xs:element type="xs:short" name="com.asp_Bi_250_Premium"/>
+                                <xs:element name="com.asp_rating">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="vehicle">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element name="coverages">
+                                              <xs:complexType>
+                                                <xs:sequence>
+                                                  <xs:element name="coverage" maxOccurs="unbounded" minOccurs="0">
+                                                    <xs:complexType>
+                                                      <xs:simpleContent>
+                                                        <xs:extension base="xs:string">
+                                                          <xs:attribute type="xs:string" name="code" use="optional"/>
+                                                          <xs:attribute type="xs:short" name="premium" use="optional"/>
+                                                        </xs:extension>
+                                                      </xs:simpleContent>
+                                                    </xs:complexType>
+                                                  </xs:element>
+                                                </xs:sequence>
+                                              </xs:complexType>
+                                            </xs:element>
+                                          </xs:sequence>
+                                          <xs:attribute type="xs:string" name="vehicle" use="optional"/>
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element type="xs:string" name="LOBCd"/>
+                          <xs:element name="ContractTerm">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element type="xs:date" name="EffectiveDt"/>
+                                <xs:element name="DurationPeriod">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element type="xs:byte" name="NumUnits"/>
+                                      <xs:element type="xs:string" name="UnitMeasurementCd"/>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="QuoteInfo">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element type="xs:date" name="QuotePreparedDt"/>
+                                <xs:element type="xs:string" name="Description"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="PersAutoLineBusiness">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="PersDriver">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="GeneralPartyInfo">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="NameInfo">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element name="PersonName">
+                                              <xs:complexType>
+                                                <xs:sequence>
+                                                  <xs:element type="xs:string" name="Surname"/>
+                                                  <xs:element type="xs:string" name="GivenName"/>
+                                                </xs:sequence>
+                                              </xs:complexType>
+                                            </xs:element>
+                                          </xs:sequence>
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="DriverInfo">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="PersonInfo">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element type="xs:string" name="GenderCd"/>
+                                            <xs:element type="xs:date" name="BirthDt"/>
+                                          </xs:sequence>
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="PersDriverInfo">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element type="xs:byte" name="com.asp_TotalPoints"/>
+                                      <xs:element type="xs:byte" name="com.asp_WorkLossWaiver"/>
+                                      <xs:element type="xs:byte" name="SeniorDriver"/>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                              <xs:attribute type="xs:string" name="id"/>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="PersVeh">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element type="xs:short" name="ModelYear"/>
+                                <xs:element name="FullTermAmt">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element type="xs:short" name="Amt"/>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element type="xs:byte" name="MultiCarDiscountInd"/>
+                                <xs:element name="Coverage" maxOccurs="unbounded" minOccurs="0">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element type="xs:string" name="CoverageCd"/>
+                                      <xs:element type="xs:string" name="CoverageDesc"/>
+                                      <xs:element name="Limit" maxOccurs="unbounded" minOccurs="0">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element type="xs:string" name="FormatText" minOccurs="0"/>
+                                            <xs:element type="xs:int" name="FormatInteger" minOccurs="0"/>
+                                            <xs:element type="xs:string" name="LimitAppliesToCd" minOccurs="0"/>
+                                          </xs:sequence>
+                                        </xs:complexType>
+                                      </xs:element>
+                                      <xs:element name="CurrentTermAmt" minOccurs="0">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element type="xs:string" name="Amt"/>
+                                          </xs:sequence>
+                                        </xs:complexType>
+                                      </xs:element>
+                                      <xs:element name="Deductible" minOccurs="0">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element type="xs:short" name="FormatInteger"/>
+                                          </xs:sequence>
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element type="xs:byte" name="com.asp_ProofOfPrior"/>
+                                <xs:element type="xs:byte" name="com.asp_Stability"/>
+                                <xs:element type="xs:byte" name="com.asp_Renewal"/>
+                                <xs:element type="xs:byte" name="com.asp_PaidinFull"/>
+                                <xs:element type="xs:byte" name="Surcharge"/>
+                              </xs:sequence>
+                              <xs:attribute type="xs:string" name="id"/>
+                              <xs:attribute type="xs:string" name="RatedDriverRef"/>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="SignonRs">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ClientApp">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element type="xs:string" name="Org"/>
+                    <xs:element type="xs:string" name="Name"/>
+                    <xs:element type="xs:float" name="Version"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Status">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element type="xs:byte" name="StatusCd"/>
+                    <xs:element type="xs:string" name="StatusDesc"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
