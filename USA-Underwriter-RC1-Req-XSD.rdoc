@@ -364,7 +364,7 @@
                                       <xs:element name="Limit" maxOccurs="unbounded" minOccurs="0">
                                         <xs:complexType>
                                           <xs:sequence>
-                                            <xs:element type="xs:int" name="FormatInteger"/>
+                                            <xs:element type="xs:float" name="FormatInteger"/>
                                             <xs:element type="xs:string" name="LimitAppliesToCd" minOccurs="0"/>
                                           </xs:sequence>
                                         </xs:complexType>
