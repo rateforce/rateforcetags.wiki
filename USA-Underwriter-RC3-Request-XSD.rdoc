@@ -1,0 +1,69 @@
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="ACORD">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="SignonRq">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SignonPswd">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="CustId">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element type="xs:string" name="SPName"/>
+                          <xs:element type="xs:int" name="CustLoginId"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="CustPswd">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element type="xs:string" name="EncryptionTypeCd"/>
+                          <xs:element type="xs:string" name="Pswd"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="InsuranceSvcRq">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element type="xs:string" name="RqUID"/>
+              <xs:element name="PersAutoPolicyQuoteInqRq">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="PersPolicy">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="PaymentOption">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element type="xs:byte" name="PaymentPlanCd"/>
+                                <xs:element name="DepositAmt">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element type="xs:float" name="Amt"/>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
